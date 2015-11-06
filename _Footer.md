@@ -1,0 +1,1 @@
+![BP Banner](https://raw.githubusercontent.com/calblueprint/calblueprint.org.old/master/app/assets/images/banner-facebook.png)
